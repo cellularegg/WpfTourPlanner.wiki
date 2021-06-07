@@ -17,3 +17,4 @@ In the App.config all settings are stored. The following keys are expected under
 * "**SummaryReportFileName**" The file name of the summary report including all tours
 * "**WorkingDirectory**" The directory where the images of newly created tours are saved
 * "**MapQuestEnvironmentVarName**" The environment variable name of the environment variable containing the MapQuest API key. The API key is stored as an environment variable so I can release working UWP Apps while keeping my API key a secret.
+Additionally configuration for log4net see [official documentation](https://logging.apache.org/log4net/release/manual/configuration.html)
